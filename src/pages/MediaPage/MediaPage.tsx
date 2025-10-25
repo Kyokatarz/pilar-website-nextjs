@@ -10,6 +10,10 @@ import SubSectionHeader from "@/components/SubSectionHeader";
 
 const youtubeMedia = [
   {
+    title: '"Esparto, embodied", performative installation (2025)',
+    url: "https://www.youtube.com/watch?v=5kvfjWZIahk",
+  },
+  {
     title: '"Esparto, approached", multimedia installation (2025)',
     url: "https://youtu.be/0y-UqKSsuU8",
   },
@@ -61,11 +65,6 @@ const youtubeMedia = [
     title:
       'Cello Concerto, "Five Pieces of Advice" (2019) - Orchestre national d’Île-de-France, with Victor Julien-Laferrière',
     url: "https://youtu.be/SoXzcFe78Jw?t=2645",
-  },
-  {
-    title:
-      '"Relative Distance", for flute and computer-generated sound (2019) – Francisco Rojas Huertas',
-    url: "https://www.youtube.com/watch?v=2j2BSpcZgkA",
   },
 ];
 
@@ -133,22 +132,21 @@ const MediaPage = () => {
         </SubSectionHeader>
         <ul className="mt-3" id="premiers">
           <ListItem>
-            "Esparto, embodied", performed installation (2025) - Second artistic
-            component of my doctoral degree, to be open for the audience on
-            October 18 (13-16h), 2025, in Organo Hall of the Helsinki Music
-            Center
-          </ListItem>
-          <ListItem>
-            "Music for a potted plant", for classical guitar (2024) - To be
-            premiered by Rody van Gemert in Helsinki’s Temppeliaukio Church at
-            The Finnish Association of Soloists' Autumn series, on October 18
-            (19h), 2025
+            "done for the day", solo performer version (2025) - Performed by
+            Pilar Miralles alongside the electroacoustic piece "Fusilli con
+            lentejas" (2023) on November 1, 2025, at the WHS Teatteri Union in
+            Helsinki, as part of the SOLA Festival
           </ListItem>
           <ListItem>
             "Esparto, revisited", multimedia installation (2025-26) - Third
             artistic component of my doctoral degree, to be open for the
-            audience in March 2026 (date TBA), in Black Box of the Helsinki
+            audience on March 17, 2026 (time TBA), in Black Box of the Helsinki
             Music Center
+          </ListItem>
+          <ListItem>
+            "they depart us quietly", for solo alto flute (2025-26) - To be
+            premiered by Malla Vivolin on April 18th (12h), 2026, at the Sara
+            Hildén Art Museum in Tampere, as part of the Tampere Biennale '26
           </ListItem>
         </ul>
       </div>
