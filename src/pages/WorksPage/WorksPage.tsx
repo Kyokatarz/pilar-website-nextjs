@@ -78,6 +78,18 @@ const WorksPage = () => {
           </a>
         </ListItem>
         <ListItem>
+          <em>Música para una maceta</em>, for classical guitar (November 2024)
+          – Premiered by Rody van Gemert, October 18, 2025 (Helsinki, Finland){" "}
+          <a
+            href="https://archive.org/details/musica-para-una-maceta"
+            target="_blank"
+            rel="noreferrer"
+            className="text-blue-500"
+          >
+            [PDF]
+          </a>
+        </ListItem>
+        <ListItem>
           <em>En aquel cortijo no había luz</em>, for cowbells (October 2024) –
           Premiered by Stèles Duo at FCAYC, October 26, 2024 (Cerezales del
           Condado, Spain){" "}

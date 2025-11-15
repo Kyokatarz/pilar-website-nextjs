@@ -75,31 +75,26 @@ const FullAbout = () => {
           <ul className="text-justify">
             <Paragraph>
               <em>
-                Listening through remembrance: An autoethnography of presence in
-                the age of disposability
+                Listening homeward: On how to remember in the age of
+                disposability
               </em>
               <br />
               <br />
-              <em>Listening through remembrance</em> is an artistic research
-              project, meaning that my artistic doings are my main means of
-              inquiry. In this research, I am looking into the concept of
-              presence to explore a relationship with the world that is not
-              based on disposability, that is, on fast-paced discard and
-              replacement (and, therefore, forgetfulness). For that, I am using
-              the notions of remembrance and listening to find (or even create)
-              the "anchor points" that we need to acknowledge ourselves as part
-              of the reality we inhabit. Jean-Luc Nancy's continual ideas on
-              presence and listening related to remaining open to the unfoldings
-              of the world represent one of the theoretical pillars of the
-              research. My objective is to understand remembrance as an access
-              point to this kind of attitude toward the world, allowing meanings
-              and values to be continuously restored through a sense of
-              familiarity, intimacy, or closeness. My field practice takes place
-              in my homeland, in rural Southeastern Spain, and the images,
-              sounds, objects, and voices collected from it are collectively
-              recalled in a series of three multimedia installations in which I
-              invite the audience, back in Finland, to further engage with their
-              own remembrances.
+              <em>Listening homeward</em> is an artistic research project,
+              meaning that my artistic doings are my main means of inquiry. This
+              research aims at understanding listening as a catalyst of
+              remembrance in the context of a world in which things are
+              susceptible to being quickly and effortlessly discarded, replaced,
+              and, therefore, forgotten. The project has been developing through
+              the documentation of my field trips, in which I re-encounter
+              certain places, objects, and voices from my homeland in rural
+              Southeastern Spain, the re-engagement with the documented material
+              back in Finland, and its re-assemblage in a series of three
+              multimedia installations, so that this re-engagement can be
+              further extended to an audience. Ultimately, the research aims at
+              answering the following question: How can listening help us
+              remember in a world of disposable nature? That is, how can we
+              “make home” through listening in such a context?
             </Paragraph>
           </ul>
           <br />

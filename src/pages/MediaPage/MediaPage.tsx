@@ -33,7 +33,7 @@ const youtubeMedia = [
   },
   {
     title:
-      '"Music to watch the clouds pass by on a windless day", for seven players (2023) - Ensemble Ascolta and students from the akademie kontemporär 2023',
+      '"Music to watch the clouds pass by on a windless day", for seven players (2023) - Ensemble Ascolta and students from the akademie kontemporär',
     url: "https://www.youtube.com/watch?v=CVqphkx-Qlw",
   },
   {
@@ -53,18 +53,32 @@ const youtubeMedia = [
   },
   {
     title:
-      '"Grito al cielo" ("Scream to the Sky"), for wind quintet (2021) – Glauka Quintet',
+      '"Hunger and fear bred anger", for piano, cello, and percussion (2022) – NYKY Ensemble',
+    url: "https://www.youtube.com/live/Q12Duopu4mk?si=RM3oEaEaaBLLDVtY&t=3293",
+  },
+  {
+    title:
+      '"Piano Concerto: Allegory of the five industrial forces" (2022) – Orchestre national d’Île-de-France, with Marie-Ange Nguci',
+    url: "https://www.youtube.com/watch?v=quXTd4CR1sw",
+  },
+  {
+    title: '"Grito al cielo", for wind quintet (2021) – Glauka Quintet',
     url: "https://www.youtube.com/watch?v=i21ZI6iVQdU&amp;list=PLmCBAACC1BUa5u5jDfHdnVzeZ46RxWjnX&amp;index=3",
   },
   {
     title:
-      '"Caressing You till My Fingers Bleed", for computer-generated sound (2020) – MuTeFest 20’ (Festival of Musical Creation with Technology 2020)',
+      '"Caressing You till My Fingers Bleed", for computer-generated sound (2020) – MuTeFest 2020',
     url: "https://youtu.be/5KWVNMhr85w?t=1343",
   },
   {
     title:
-      'Cello Concerto, "Five Pieces of Advice" (2019) - Orchestre national d’Île-de-France, with Victor Julien-Laferrière',
+      '"Cello Concerto: Five Pieces of Advice" (2019) - Orchestre national d’Île-de-France, with Victor Julien-Laferrière',
     url: "https://youtu.be/SoXzcFe78Jw?t=2645",
+  },
+  {
+    title:
+      '"Nun komm, der Heiden Heiland", for computer-generated sound (2019) - Live sound diffusion at the Sibelius Academy (2023)',
+    url: "https://www.youtube.com/watch?v=jpSFiFXpY-A",
   },
 ];
 
@@ -73,18 +87,9 @@ const MediaPage = () => {
     <Section maxWidth="max-w-screen-2xl">
       <h1 className="text-4xl font-bold text-center mb-6">Media</h1>
       <span className="text-1xl italic text-gray-600 text-center mb-4">
-        Many of the works composed before 2023 do not represent my current
-        artistic interests (although I still cherish them).
-        <br />
-        Take a look at my{" "}
-        <Link href="/#landing-introduction" className="text-blue-500">
-          artist statement
-        </Link>{" "}
-        to get an idea of what I could be up to for upcoming creations.
-        <br />
-        You can take a look as well at the end of this page for a list of
-        upcoming premieres.
+        Take a look at the end of this page for a list of upcoming premieres.
       </span>
+      <br />
       <br />
       <div className="w-full flex flex-col md:flex-row md:flex-wrap md:justify-center">
         {youtubeMedia.map((item, index) => (
@@ -132,15 +137,9 @@ const MediaPage = () => {
         </SubSectionHeader>
         <ul className="mt-3" id="premiers">
           <ListItem>
-            "done for the day", solo performer version (2025) - Performed by
-            Pilar Miralles alongside the electroacoustic piece "Fusilli con
-            lentejas" (2023) on November 1, 2025, at the WHS Teatteri Union in
-            Helsinki, as part of the SOLA Festival
-          </ListItem>
-          <ListItem>
             "Esparto, revisited", multimedia installation (2025-26) - Third
             artistic component of my doctoral degree, to be open for the
-            audience on March 17, 2026 (time TBA), in Black Box of the Helsinki
+            audience on March 17, 2026 (16-20h), in Black Box of the Helsinki
             Music Center
           </ListItem>
           <ListItem>
