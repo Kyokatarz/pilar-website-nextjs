@@ -75,26 +75,29 @@ const FullAbout = () => {
           <ul className="text-justify">
             <Paragraph>
               <em>
-                Listening homeward: On how to remember in the age of
-                disposability
+                Compos(t)ing: Resisting disposability through sedimented
+                listening
               </em>
               <br />
               <br />
-              <em>Listening homeward</em> is an artistic research project,
-              meaning that my artistic doings are my main means of inquiry. This
-              research aims at understanding listening as a catalyst of
-              remembrance in the context of a world in which things are
-              susceptible to being quickly and effortlessly discarded, replaced,
-              and, therefore, forgotten. The project has been developing through
-              the documentation of my field trips, in which I re-encounter
-              certain places, objects, and voices from my homeland in rural
-              Southeastern Spain, the re-engagement with the documented material
-              back in Finland, and its re-assemblage in a series of three
-              multimedia installations, so that this re-engagement can be
-              further extended to an audience. Ultimately, the research aims at
-              answering the following question: How can listening help us
-              remember in a world of disposable nature? That is, how can we
-              “make home” through listening in such a context?
+              <em>Compos(t)ing</em> is an artistic research project, meaning
+              that my artistic doings are my main means of inquiry. This project
+              was born from the need to resist today’s turn toward
+              disposability. Inspired by Nadia Seremetakis’ concept of “dust”,
+              my inquiry responds to fast-paced discarding and forgetfulness,
+              and aims to acknowledge the self as compos(t)ed with layers of
+              sedimented memory, that is, with the traces that objects, places,
+              and voices leave as an imprint on our bodies. The artistic
+              practice of compos(t)ing turns toward listening as a catalyst of
+              remembrance, that is, as a means to re-engage with those layers of
+              sedimented memory. Through the re-assemblage of documented
+              (re)encounters with objects, places, and voices in the format of
+              multimedia installations, this re-engagement is further extended
+              to the audience. The project ultimately aims at answering the
+              following question: How can the practice of compos(t)ing, that is,
+              of composing with compost, restore our capacity to become vessels
+              of memory as a means of resisting the estrangement of a disposable
+              world?
             </Paragraph>
           </ul>
           <br />
